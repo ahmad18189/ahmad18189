@@ -4,7 +4,7 @@
 
 CTO at Majal Tech, Milestone KSA and Yalla Business, and consultant to companies across Saudi Arabia and the Gulf. Building on Frappe and ERPNext since 2014; second certified ERPNext Specialist on Frappe School. Based in Istanbul, working remotely in Arabic and English.
 
-[LinkedIn](https://www.linkedin.com/in/ahmad18189/) · [AI Lounge](https://ai.lounge.ai/@ahmad18189) · [Email](mailto:ahmad18189@gmail.com)
+[Website](https://ahmad18189.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmad18189/) · [AI Lounge](https://ai.lounge.ai/@ahmad18189) · [Email](mailto:ahmad18189@gmail.com)
 
 ## What I can do for you
 
