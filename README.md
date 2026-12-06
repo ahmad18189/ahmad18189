@@ -1,18 +1,19 @@
 # Ahmed Abdelrahman · أحمد عبد الرحمن
 
-**CTO & ERP/AI Consultant.** I help companies get more out of their ERP, and put AI to work on top of it.
+**CTO and business, technology & AI consultant.** I help companies turn business problems into working systems, with AI where it pays off.
 
-CTO at Majal Tech, Milestone KSA and Yalla Business, and consultant to companies across Saudi Arabia and the Gulf. Building on Frappe and ERPNext since 2014; second certified ERPNext Specialist on Frappe School. Based in Istanbul, working remotely in Arabic and English.
+CTO at Majal Tech, Milestone KSA and Yalla Business, and consultant to other companies across Saudi Arabia and the Gulf. I start with how a business makes money and where it loses time, then design and build what fixes it. Based in Istanbul, working remotely in Arabic and English.
 
 [Website](https://ahmad18189.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmad18189/) · [AI Lounge](https://ai.lounge.ai/@ahmad18189) · [Email](mailto:ahmad18189@gmail.com)
 
 ## What I can do for you
 
-1. **AI assistants on your business data.** Your team asks in Arabic or English and gets answers from live ERP records. I build the RAG layer, the tool-calling agents and the safety rules: each user sees only what their role allows, and nothing is written without approval. Runs on local models (Ollama) when data can't leave your servers.
-2. **ERPNext / Frappe implementation and rescue.** Architecture, custom DocTypes, workflows, reports, permissions, data migration and production support.
-3. **Integrations.** WhatsApp (Unifonic, Azeer), payment gateways (Tap, PayTabs), loyalty (Mokafaa), POS migration (Foodics) and the third-party APIs your business depends on.
-4. **SaaS on Frappe.** Multi-tenant products with automatic tenant provisioning and signup flows.
-5. **Fractional CTO and technical advisory.** Architecture reviews, roadmaps, leading remote teams, and helping developers adopt AI coding tools (Claude Code, Cursor) without losing code quality.
+- **Business and technology strategy.** Map how you operate, find what costs time and money, and turn it into a roadmap. As a fractional CTO, I lead the delivery.
+- **AI agents and assistants on your data.** Your team asks in Arabic or English and gets answers from live business records. I build the RAG layer, the tool-calling agents and the safety rules: each user sees only what their role allows, and nothing is written without approval. Runs on local models (Ollama) when data can't leave your servers.
+- **Operations platforms and ERP.** ERP, POS, CRM and custom operations systems. Building on ERPNext/Frappe since 2014 (second certified ERPNext Specialist on Frappe School), and rescuing stuck implementations.
+- **Integrations and automation.** WhatsApp (Unifonic, Azeer), payment gateways (Tap, PayTabs), loyalty (Mokafaa), POS migration (Foodics) and the third-party APIs your business depends on.
+- **SaaS products.** From idea to a multi-tenant product with tenant provisioning and signup flows.
+- **Teams and AI adoption.** Hiring and leading remote teams, architecture reviews, and helping developers adopt AI coding tools (Claude Code, Cursor) without losing code quality.
 
 **Ways to work together:** a consultation call · a fixed-scope project · ongoing fractional CTO / advisory · team workshops on AI-assisted development, RAG and agents.
 
@@ -30,4 +31,4 @@ CTO at Majal Tech, Milestone KSA and Yalla Business, and consultant to companies
 
 **Stack:** Python · Frappe · ERPNext · FastAPI · Vue · Electron · MariaDB · Ollama · OpenAI-compatible APIs · OpenRouter · LangGraph · MCP · Claude Code · Cursor
 
-📬 **Need help with ERPNext or AI on your business data?** Message me on [LinkedIn](https://www.linkedin.com/in/ahmad18189/) or email [ahmad18189@gmail.com](mailto:ahmad18189@gmail.com).
+📬 **Want to talk about where your business is stuck?** Message me on [LinkedIn](https://www.linkedin.com/in/ahmad18189/) or email [ahmad18189@gmail.com](mailto:ahmad18189@gmail.com).
